@@ -1,24 +1,15 @@
 ACE - home workout tracker (installable web app)
 
-WHAT'S IN THIS FOLDER
-index.html, manifest.webmanifest, sw.js and the icon files. Keep them together.
+UPDATING THE LIVE COPY (GitHub Pages, from your phone)
+In your Ace repository tap Add file, then Upload files, and choose every file
+from this folder (index.html, sw.js, manifest.webmanifest and the four icon
+PNGs). Files with the same name replace the old ones. Tap Commit changes and
+wait a minute or two.
 
-STEP 1 - PUT IT ONLINE (it needs https to install)
-Any static host works. Easiest options:
-- Netlify Drop (app.netlify.com/drop): drag this whole folder onto the page.
-- GitHub Pages: upload the files to a repository and turn on Pages.
-- Cloudflare Pages: create a project and upload the folder.
+NEW HOME SCREEN ICON
+Phones keep the old icon. Remove Ace from your home screen, open the site
+again and use Install app or Add to Home screen.
 
-STEP 2 - INSTALL IT ON YOUR PHONE
-- iPhone: open the link in Safari, tap Share, then Add to Home Screen.
-- Android: open the link in Chrome, open the menu, then Install app
-  (or Add to Home screen).
-
-MOVING YOUR EXISTING WORKOUTS
-Your data is stored per website, so the new app starts empty. In the old
-version, open History, tap Show backup and copy the text. In Ace, open
-History, paste it into the box and tap Restore from text.
-
-UPDATING LATER
-If you change index.html, edit the version name at the top of sw.js
-(for example ace-v1 to ace-v2) so phones pick up the new copy.
+FIRST-TIME SETUP
+Put the files on any https static host (GitHub Pages, Netlify, Cloudflare
+Pages), open the link on your phone, then install it from the browser menu.
